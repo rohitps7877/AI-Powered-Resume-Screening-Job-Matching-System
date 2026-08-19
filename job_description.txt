@@ -1,0 +1,36 @@
+Amazon — Software Development Engineer Intern
+
+Description
+
+Do you want to solve real customer problems through innovative technology? Do you enjoy working on scalable services in a collaborative team environment? Do you want to see your code directly impact millions of customers worldwide?
+
+At Amazon, we hire the best minds in technology to innovate and build on behalf of our customers. Our Software Development Engineer (SDE) interns use modern technology to solve complex problems while seeing their work's impact first-hand. As an SDE intern, you will work alongside experienced engineers and contribute to projects that matter to customers.
+
+As an intern, you will have the opportunity to design, develop, test, and maintain software systems. You will work on technical problems involving distributed systems, scalability, automation, optimization, data, and cloud technologies. You will also learn how to own your work from design through implementation and operation.
+
+Key Job Responsibilities
+Collaborate with experienced engineers to design, develop, and operate innovative products and services.
+Design and build scalable solutions in large distributed computing environments.
+Develop high-quality, maintainable software using appropriate programming languages and engineering best practices.
+Build systems that are scalable, fault-tolerant, reliable, and cost-effective.
+Participate in code reviews and contribute to technical documentation.
+Work in an agile environment to deliver high-quality software.
+Debug, troubleshoot, test, and resolve software issues.
+Contribute to automation and improvements in software development and operational processes.
+Learn and apply modern technologies, including cloud and AI-powered development tools where applicable.
+Basic Qualifications
+Currently pursuing a Bachelor's or Master's degree in Computer Science, Computer Engineering, Data Science, Information Systems, or a related STEM field.
+Experience with at least one general-purpose programming language such as Java, Python, C++, C#, Go, Rust, or TypeScript.
+Knowledge of data structures, algorithms, object-oriented design, and basic computer science fundamentals.
+Ability to solve programming and technical problems.
+Preferred Qualifications
+Previous technical internship or strong project experience.
+Experience with SQL/NoSQL databases.
+Experience with AWS or other cloud platforms.
+Familiarity with distributed or multi-tier systems.
+Experience with Git/version control.
+Debugging and troubleshooting complex software systems.
+Basic understanding of the software development lifecycle (SDLC).
+Strong analytical and problem-solving skills.
+Ability to learn new technologies quickly.
+Good written and verbal communication skills.
